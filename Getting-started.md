@@ -11,3 +11,12 @@ source ~/.bashrc
 ```
 
 This script installs everything you need, from various tools like git and terminator to most of our ROS packages. 
+
+Once everything is installed, you should be able to simulate our robot and environment. 
+To do so, run the following commands each in a separate terminal (terminator is very handy for this, you can split the windows)
+```bash
+astart robotics_testlabs
+amiddle robotics_testlabs
+rviz-amigo
+``` 
+in the RVIZ windows, you can see the robot and give it pose estimates and navigation goals. 

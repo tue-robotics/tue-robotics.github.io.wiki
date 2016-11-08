@@ -24,7 +24,7 @@ ahardware
 ```
 on amigo2 and use the dashboard to home all the hardware. 
 
-For starting Sergio, replace the *a* in the commands with a *s*. 
+For starting Sergio, replace the **a** in the commands with a **s**. 
 
 Then you can run a challenge: 
 

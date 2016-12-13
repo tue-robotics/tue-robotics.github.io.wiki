@@ -18,5 +18,7 @@ To do so, run the following commands each in a separate terminal (terminator is 
 astart robotics_testlabs
 amiddle robotics_testlabs
 rviz-amigo
+amigo-console # and type amigo.<tab>
+robot-console # and type amigo <tab>
 ``` 
 in the RVIZ windows, you can see the robot and give it pose estimates and navigation goals. 

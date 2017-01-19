@@ -459,19 +459,13 @@
 | Loy
 | Own laptop as carry-on (don't want to waste a devpc for TC work)
 |-
-| Luis
-| athome5 (BTO)
-|-
-| Erik
-| athome9 (Laptop - Dell Inspiron, PICO laptop)
-|-
 | Tim
 | Own laptop as carry-on
 |-
 | Ramon
-| athome6 (BTO)
+| 
 |-
-| Sjoerd
-| Own laptop
+| Matthijs
+| athome6 (BTO)
 |-
 |}

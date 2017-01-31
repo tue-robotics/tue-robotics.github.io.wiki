@@ -1,16 +1,25 @@
 Our robots, [AMIGO](http://roboticopenplatform.org/wiki/AMIGO) and [SERGIO](http://roboticopenplatform.org/wiki/Main_Page#SERGIO) run using ROS. We run ROS on top of Ubuntu Linux. 
 
-1. To get started, install your laptop with [Ubuntu 14.04 64-bit](https://uec-images.ubuntu.com/releases/14.04/release/)
-2. Once that is done, you can install [ROS Indigo on your Ubuntu system](http://wiki.ros.org/indigo/Installation/Ubuntu). 
+1. To get started, install your laptop with [Ubuntu 16.04 64-bit](https://uec-images.ubuntu.com/releases/16.04/release/)
+2. Once that is done, you can install [ROS Kinetic on your Ubuntu system](http://wiki.ros.org/kinetic/Installation/Ubuntu). 
 3. If this is your first time using ROS, its good to try out some of the [tutorials on ROS](http://wiki.ros.org/). 
 4. If you are comfortable with ROS, then it's time to install our software. For that we have a big script: 
 ```bash
-source <(wget -O- https://raw.githubusercontent.com/tue-robotics/tue-env/master/installer/scripts/bootstrap-ros-indigo)
+source <(wget -O- https://raw.githubusercontent.com/tue-robotics/tue-env/master/installer/scripts/bootstrap-ros-kinetic)
 tue-get install tue-dev
 source ~/.bashrc
 ```
 
-This script installs everything you need, from various tools like git and terminator to most of our ROS packages. 
+This script installs everything you need, from various tools like git and terminator to most of our ROS packages.
+
+(If you get an error "~/ros/kinetic/dev/devel/setup.bash not found"
+then run catkin_make manually in "~/ros/kinetic/system" and "~/ros/kinetic/dev")
+
+Update and build:
+```
+tue-get update
+tue-make
+```
 
 Once everything is installed, you should be able to simulate our robot and environment. 
 To do so, run the following commands each in a separate terminal (terminator is very handy for this, you can split the windows)

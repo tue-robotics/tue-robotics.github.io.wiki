@@ -22,7 +22,7 @@ tue-make
 ```
 
 Once everything is installed, you should be able to simulate our robot and environment. 
-To do so, run the following commands each in a separate terminal (terminator is very handy for this, you can split the windows with ctrl-shift-O and ctrl-shift-E or via right-clicks)
+To do so, run the following commands each in a separate terminal (terminator is very handy for this, you can split the windows with <kbd>ctrl</kbd> + <kbd>shift</kbd> + <kbd>O</kbd> and <kbd>ctrl</kbd> + <kbd>shift</kbd> + <kbd>E</kbd> or via right-clicks)
 ```bash
 astart robotics_testlabs
 amiddle robotics_testlabs

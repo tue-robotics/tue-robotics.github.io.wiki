@@ -24,9 +24,11 @@ tue-make
 Once everything is installed, you should be able to simulate our robot and environment. 
 To do so, run the following commands each in a separate terminal (terminator is very handy for this, you can split the windows with <kbd>ctrl</kbd> + <kbd>shift</kbd> + <kbd>O</kbd> and <kbd>ctrl</kbd> + <kbd>shift</kbd> + <kbd>E</kbd> or via right-clicks)
 ```bash
-astart robotics_testlabs
-amiddle robotics_testlabs
-rviz-amigo
+roscore
+amigo-start
+amigo-free-mode
+amigo-rviz
+rosrun challenge challenge.py amigo
 amigo-console # and type amigo.<tab>
 robot-console # and type amigo <tab>
 ``` 

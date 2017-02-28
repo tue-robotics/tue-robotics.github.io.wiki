@@ -1,12 +1,14 @@
 Both our robots have an alias to launch their basic processes. 
 For Amigo, run 
 ```bash
-astart
+amigo-start
 ```
 
 and 
 ```bash
-amiddle
+amigo-challenge-<tab>
+# or
+amigo-free-mode
 ```
 
 Both a separate terminals on amigo1 (use sshamigo1 to log into it)

@@ -1,35 +1,21 @@
-Both our robots have an alias to launch their basic processes. 
+Both our robots have an alias to launch their basic processes, including the hardware. These are auto-started, but in case:
 For Amigo, run 
 ```bash
 amigo-start
 ```
-
-and 
+The higher level software is depend on the situation, therefore multiple aliassen are available.
 ```bash
 amigo-challenge-<tab>
 # or
 amigo-free-mode
 ```
+Always run the higher level software on AMIGO2. AMIGO1 is reserved for the hardware and other lower/backend software.
 
-Both a separate terminals on amigo1 (use sshamigo1 to log into it)
-On your local machine, run 
-and 
+To keep an eye on the batteries and hardware status open a robot dashboard by
 ```bash
 adashboard
 ```
-to keep an eye on the batteries and hardware status. 
+Keep in mind that need to be connect to the roscore on the robot. The dashboard is also used to for enabling and homing of the hardware.
 
-To start the hardware, run 
-and 
-```bash
-ahardware
-```
-on amigo2 and use the dashboard to home all the hardware. 
 
 For starting Sergio, replace the **a** in the commands with a **s**. 
-
-Then you can run a challenge: 
-
-```bash
-rosrun challenge_xxx challenge_xxx.py
-```

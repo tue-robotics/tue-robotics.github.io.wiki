@@ -14,3 +14,4 @@ Before starting, the following items (at location) should be acquired:
 
 # General AMIGO tutorials
 * [Starting up and shutting down AMIGO](https://github.com/tue-robotics/tue-robotics.github.io/wiki/Starting-up-and-shutting-down-AMIGO)
+* [AMIGO Middleware](https://github.com/tue-robotics/tue-robotics.github.io/wiki/AMIGO-Middleware)

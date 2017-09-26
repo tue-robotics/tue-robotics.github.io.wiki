@@ -29,10 +29,7 @@ Now AMIGO is ready to go: it listens to joint reference trajectories and will ex
 Now you can continue to the middleware tutorial
 
 # Shutting Down AMIGO
-Make sure that every terminal is stopped with Ctrl+c. Then type the following command:
-<pre>
-ado "sudo halt -p"
-</pre>
+Make sure that every terminal is stopped with Ctrl+c. Then press every power button on te pc's on Amigo once to shut them down.  After all pc's have shut down, press the main switch (green button) to shut Amigo down.
 
 # Further Tutorials
 Usually, it is also necessary to start the middle-level planning and control systems and possibly a challenge. Hereto, go to 

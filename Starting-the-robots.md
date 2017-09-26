@@ -12,6 +12,13 @@ Before starting, the following items (at location) should be acquired:
     * **When AMIGO's hardware is enabled (emergency button released) 1 person is responsible for holding the wireless emergency button. This person must never leave AMIGO unattended.**
 * DevPC or PC with communication to AMIGO
 
+# Starting AMIGO
+* Put four fresh batteries in AMIGO. If you don't attend to start driving immediately, you might replace *one* battery with the power supply. Make sure this is set up at 24 V.
+* Switch on AMIGO
+* amigo-start already running
+* start dashboard always on visible workspace
+* home the all body parts
+    * Note: if spindle crash: restart
 Both our robots have an alias to launch their basic processes, including the hardware. These are auto-started, but in case:
 For Amigo, run 
 ```bash

@@ -29,7 +29,7 @@ amigo-start
 amigo-free-mode
 amigo-rviz
 amigo-console # and type amigo.<tab>
-robot-console # and type amigo <tab>
+robot-console # and type amigo <tab>, e.g "amigo inspect the cabinet" and "amigo bring the coke to the dinner_table"
 ``` 
 in the RViz windows, you can see the robot and give it pose estimates and navigation goals. 
 
@@ -37,10 +37,10 @@ Or, to start a predefined RoboCup@Home challenge:
 ```bash
 roscore
 amigo-start
-amigo-challenge-<tab>
+amigo-challenge-<tab> # e.g. amigo-challenge-storing-groceries
 amigo-rviz
 ``` 
-There are various challenges, such as "Storing groceries", "Help-me-carry" and a bunch more. Implementations and README-files are at [tue_robocup](https://github.com/tue-robotics/tue_robocup)
+There are various challenges, such as "Storing groceries", "Help-me-carry", "Speech and Person Recognition" and a bunch more. Implementations and README-files are at [tue_robocup](https://github.com/tue-robotics/tue_robocup)
 
 When Amigo asks something in the simulation, you can reply via 
 ```bash

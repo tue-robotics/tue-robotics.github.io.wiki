@@ -67,7 +67,7 @@
 | Power cables
 | Many
 |
-| Have one ore two long cables, multiple large blocks
+| Have one or two long cables, multiple large blocks
 |
 |-
 |}

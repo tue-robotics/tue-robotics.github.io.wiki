@@ -9,7 +9,7 @@ By default, demo_mode.launch is launched on amigo2 upon startup. If you want to 
 * Logon to amigo2: ```sshamigo2```
 * On amigo2, start the launch file that you want using the provided function: ```amigo-free-mode```, ```amigo-demo-intern```, ```amigo-demo-mode```.
 
-Now you can do stuff using the [user interfaces](https://github.com/tue-robotics/tue-robotics.github.io/wiki/user-interfaces.md)
+Now you can do stuff using the [user interfaces](https://github.com/tue-robotics/tue-robotics.github.io/wiki/user-interfaces)
 
 
 <!--

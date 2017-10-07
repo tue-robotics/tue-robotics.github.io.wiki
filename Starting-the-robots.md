@@ -1,5 +1,5 @@
 # Basic rules
-AMIGO's natural habitat is the TU/e hospital room. In this environment the tutorial and other test must be executed. Please note that the hospital room is used for testing, it is not a storage room!
+AMIGO's natural habitat is the TU/e testlab. Please note that the testlab is used for testing, it is not a storage room!
 Before starting, the following items (at location) should be acquired:
 * AMIGO
 * Batteries
@@ -10,7 +10,7 @@ Before starting, the following items (at location) should be acquired:
     * Wireless
     * Wired (on the PC's at AMIGO's back)
     * **When AMIGO's hardware is enabled (emergency button released) 1 person is responsible for holding the wireless emergency button. This person must never leave AMIGO unattended.**
-* DevPC or PC with communication to AMIGO
+* DevPC or PC with communication to AMIGO (there is a demo laptop and router that you can take to demos)
 
 # General AMIGO tutorials
 * [Starting up and shutting down AMIGO](https://github.com/tue-robotics/tue-robotics.github.io/wiki/Starting-up-and-shutting-down-AMIGO)

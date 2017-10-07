@@ -1,14 +1,16 @@
-# Free mode
+As is mentioned [here](Starting-up-and-shutting-down-AMIGO), a lot of 'standard' software is started on the robot upon boot. Nevertheless, the software described is not sufficient to have the robot operating autonomously.
+
+The world model, localization and navigation modules etc. enabling this are started in a single launch file that is commonly referred to as 'middleware'. There are three launch files that are relevant for demo purposes (see 'amigo_bringup/launch/state_machines/README.md'):
+* free_mode.launch: this launches ED with localization. Therefore, it entirely depends on the environment in which this is used.
+* demo_intern.launch: launches gmapping and ED without localization but with the RoboCup plugin. The furniture objects that are present in the 'robotics_testlabs' environment can be swiped into the world model.
+* demo_mode.launch: launches gmapping and ED without localization but with the RoboCup plugin. The furniture objects that are typically taken to external demos can be swiped into the world model.
+
+By default, demo_mode.launch is launched on amigo2 upon startup. If you want to change this:
 * Logon to amigo2: ```sshamigo2```
-* On amigo2, start the free mode: ```amigo-free-mode```
-* On your own pc, connect to the roscore that is running on amigo1: ```amigo-core```
-* Now you can drive around
+* On amigo2, start the launch file that you want using the provided function: ```amigo-free-mode```, ```amigo-demo-intern```, ```amigo-demo-mode```.
 
-# GMapping
-* ToDo
+Now you can do stuff using the [user interfaces](user-interfaces.md)
 
-# Challenges
-* ToDo
 
 <!--
 = Introduction =
@@ -28,7 +30,7 @@ where [robot] is replaced by either amigo or sergio
 
 = Starting the middleware using gmapping =
 If the environment is unknown, gmapping can be used to do SLAM (more info at [http://www.ros.org/wiki/gmapping gmapping]). To start the middleware with gmapping:
-# Login to amigo1: <pre>sshamigo1</pre> 
+# Login to amigo1: <pre>sshamigo1</pre>
 # Start up middleware: <pre>roslaunch amigo_launch_files middleware.launch gmapping:=true</pre>
 Similar to the above, rviz should be started:
  amigo-core

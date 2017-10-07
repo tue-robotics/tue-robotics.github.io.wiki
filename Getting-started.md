@@ -28,8 +28,16 @@ roscore
 amigo-start
 amigo-free-mode
 amigo-rviz
-rosrun challenge challenge.py amigo
 amigo-console # and type amigo.<tab>
 robot-console # and type amigo <tab>
 ``` 
-in the RVIZ windows, you can see the robot and give it pose estimates and navigation goals. 
+in the RViz windows, you can see the robot and give it pose estimates and navigation goals. 
+
+Or, to start a predefined RoboCup@Home challenge:
+```bash
+roscore
+amigo-start
+amigo-challenge-<tab>
+amigo-rviz
+``` 
+There are various challenges, such as "Storing groceries", "Help-me-carry" and a bunch more. Implementations and README-files are at [tue_robocup](https://github.com/tue-robotics/tue_robocup)

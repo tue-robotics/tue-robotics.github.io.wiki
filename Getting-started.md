@@ -41,3 +41,8 @@ amigo-challenge-<tab>
 amigo-rviz
 ``` 
 There are various challenges, such as "Storing groceries", "Help-me-carry" and a bunch more. Implementations and README-files are at [tue_robocup](https://github.com/tue-robotics/tue_robocup)
+
+When Amigo asks something in the simulation, you can reply via 
+```bash
+amigo-hear yes
+``` for example. 

@@ -6,4 +6,4 @@ TU/e participated in [RoboCup@Home](https://www.robocupathome.org). The code for
 
 Note that this wiki is being [converted](http://sinnwerkstatt.github.io/MediaWiki-to-Markdown-Javascript-Converter/) from the original but closed [CST Wiki](http://servicerobot.cstwiki.wtb.tue.nl/).
 
-Checkout [this page](Starting-the-robots.md) for information about using the robot for demonstrations.
+Checkout [this page](https://github.com/tue-robotics/tue-robotics.github.io/wiki/Starting-the-robots.md) for information about using the robot for demonstrations.

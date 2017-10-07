@@ -26,7 +26,7 @@
     * If the spindle suddenly drops, click `All`, `Restart` and try again.
 
 Now AMIGO is ready to go: it listens to joint reference trajectories and will execute these.
-Now you can continue to the [middleware tutorial](AMIGO-Middleware.md).
+Now you can continue to the [middleware tutorial](https://github.com/tue-robotics/tue-robotics.github.io/wiki/AMIGO-Middleware).
 
 # Shutting Down AMIGO
 Make sure that every terminal is stopped with Ctrl+c. Then press every power button of the computers on Amigo to shut them down.  After all computers on Amigo have shut down, press the green main switch to shut down Amigo.

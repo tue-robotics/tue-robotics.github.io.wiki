@@ -1,4 +1,4 @@
-As is mentioned [here](Starting-up-and-shutting-down-AMIGO), a lot of 'standard' software is started on the robot upon boot. Nevertheless, the software described is not sufficient to have the robot operating autonomously.
+As is mentioned [here](https://github.com/tue-robotics/tue-robotics.github.io/wiki/Starting-up-and-shutting-down-AMIGO), a lot of 'standard' software is started on the robot upon boot. Nevertheless, the software described is not sufficient to have the robot operating autonomously.
 
 The world model, localization and navigation modules etc. enabling this are started in a single launch file that is commonly referred to as 'middleware'. There are three launch files that are relevant for demo purposes (see 'amigo_bringup/launch/state_machines/README.md'):
 * free_mode.launch: this launches ED with localization. Therefore, it entirely depends on the environment in which this is used.
@@ -9,7 +9,7 @@ By default, demo_mode.launch is launched on amigo2 upon startup. If you want to 
 * Logon to amigo2: ```sshamigo2```
 * On amigo2, start the launch file that you want using the provided function: ```amigo-free-mode```, ```amigo-demo-intern```, ```amigo-demo-mode```.
 
-Now you can do stuff using the [user interfaces](user-interfaces.md)
+Now you can do stuff using the [user interfaces](https://github.com/tue-robotics/tue-robotics.github.io/wiki/user-interfaces.md)
 
 
 <!--

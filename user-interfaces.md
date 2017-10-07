@@ -1,10 +1,10 @@
 # Graphical User Interfaces
 There are a number of Graphical User Interfaces available to have the robots doing their thing:
 
-* `adashboard` starts the dashboard (at `<host>:9090`) to start, stop, home, and reset the hardware. This also contains the indicators for battery and emergency button status. N.B.: for other robots, there are other aliases. The use of the hardware dashboard is explained in [Starting up and shutting down AMIGO](Starting-up-and-shutting-down-AMIGO)
-* The [mobile-ui](##MobileUI) can be used to move the robots directly, e.g., to move the base, the arms and to have the robot say things.
+* `adashboard` starts the dashboard (at `<host>:9090`) to start, stop, home, and reset the hardware. This also contains the indicators for battery and emergency button status. N.B.: for other robots, there are other aliases. The use of the hardware dashboard is explained in [Starting up and shutting down AMIGO](https://github.com/tue-robotics/tue-robotics.github.io/wiki/Starting-up-and-shutting-down-AMIGO)
+* The [mobile-ui](https://github.com/tue-robotics/tue-robotics.github.io/wiki/user-interfaces/##MobileUI) can be used to move the robots directly, e.g., to move the base, the arms and to have the robot say things.
 * [RViz](http://wiki.ros.org/rviz) is the ROS visualization tool. This shows the robots view of the world, e.g., the map of the environment, where the robot is in this environment and where all objects are located. This UI is used to give a robot navigation goals or to set the (initial) pose of the localization algorithm. This can only be run on a laptop.
-* [Open Challenge UI](##OpenchallengeUI) to see the world through the robots eyes and to swipe furniture objects into the world model.
+* [Open Challenge UI](https://github.com/tue-robotics/tue-robotics.github.io/wiki/user-interfaces/##OpenchallengeUI) to see the world through the robots eyes and to swipe furniture objects into the world model.
 
 N.B. in the following, `<host>` refers to the network host where the required web server is running. In case of AMIGO, e.g., the server is running on `amigo1` (`192.168.44.91`), in case of SERGIO, this is `sergio1` (`192.168.44.71`) etc.
 
@@ -19,11 +19,6 @@ The mobile UI can be found by accessing `<host>:8000/amigo_mobile_ui/dist/` (you
 * On the soundboard you can have the robot speak a number of pre-programmed sentences
 * On 'Text to Speech' you can enter custom sentences for the robot to pronounce.
 * On 'Amigo hear' you can help the robot in case it doesn't hear you
-
-String to start amigo demo presentation:
-```
-{'actions': [{'action': 'demo-presentation'}]}
-```
 
 ## Open challenge UI
 The Open Challenge UI can be accessed by entering `<host>:8000/challenge_open/dist` in your favorite web browser (most convenient is to use the iPad for this purpose).

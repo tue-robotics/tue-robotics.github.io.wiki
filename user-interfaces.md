@@ -1,4 +1,4 @@
-# Graphical User Interfaces
+# User Interfaces
 There are a number of Graphical User Interfaces available to have the robots doing their thing:
 
 * `adashboard` starts the dashboard (at `<host>:9090`) to start, stop, home, and reset the hardware. This also contains the indicators for battery and emergency button status. N.B.: for other robots, there are other aliases. The use of the hardware dashboard is explained in [Starting up and shutting down AMIGO](https://github.com/tue-robotics/tue-robotics.github.io/wiki/Starting-up-and-shutting-down-AMIGO)

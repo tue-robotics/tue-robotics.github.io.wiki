@@ -27,7 +27,18 @@ The Open Challenge UI can be accessed by entering `<host>:8000/challenge_open/di
 * Move the head using the bottom-right area of the page
 * Swipe furniture objects into the world model. Make sure that the robot stands in front of the front of the furniture object to fit and that the robot has the front edges of the furniture object in view. In case you make a mistake, you can undo your swiping action using the 'Undo' button.
 * Using the 'Create walls' button you can extrude the gmapping map into a 3D wall representation.
-* The button 'AMIGO' sends the command `gpsr` over the `amigo/trigger` topic. This is currently not used.
+* The button 'AMIGO' sends the command `gpsr` over the `amigo/trigger` topic. After this, you can give commands through natural speech (either spoken or using a graphics user interface). Look under 'Speech input' below for a list of possible commands.
 
 ## ED UI
 * ToDo
+
+## Speech input
+The list of possible commands is as follows:
+* `<<navigate/go/drive>> to the <furniture>`
+* `inspect the <furniture>`
+* `<<bring/deliver/give>> me the <object> from the <furniture>`
+* `carry the <object> from the <furniture> to the <furniture>`
+* `<present/introduce> yourself [in dutch]`
+* `<<say/tell>> <<a joke/what time it is/your name/your teams name/the day of the month/the day of the week/the date>>`
+
+Here, you need to replace `<furniture>` by one of the furniture objects that is in the world model, e.g., because you swiped them in using the UI. The `<object>` needs to be one of the objects in the object set; look at the labels to know their names. Concerning the options with double brackets, you have to select one of the options. Text between square brackets is optional.

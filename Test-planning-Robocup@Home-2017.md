@@ -1,1 +1,1 @@
-[Click](goo.gl/f1tC7y)
+[Click](http://goo.gl/f1tC7y)

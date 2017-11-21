@@ -16,6 +16,7 @@ N.B. in the following, `<host>` refers to the network host where the required we
 The mobile UI can be found by accessing `<host>:8000/amigo_mobile_ui/dist/` (you can even run this tool on your mobile phone if it is connected to the RoboCupAtHome network). This contains a number of functionalities:
 * On the 'Teleop' page you can directly move the base (forward and rotate)
 * On the 'Custom poses' page you can request the robot to perform a number of pre-programmed motion with arms or torso (currently not working)
+* On 'Presentation' you can have the robot introduce itself in either Dutch or English
 * On the soundboard you can have the robot speak a number of pre-programmed sentences
 * On 'Text to Speech' you can enter custom sentences for the robot to pronounce.
 * On 'Amigo hear' you can help the robot in case it doesn't hear you

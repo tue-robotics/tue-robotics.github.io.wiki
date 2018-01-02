@@ -1,0 +1,1 @@
+This page links to documentation for topics that need to be addressed during the setup days of a RoboCup tournament.

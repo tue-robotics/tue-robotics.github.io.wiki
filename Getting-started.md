@@ -27,14 +27,14 @@ tue-make
 Once everything is installed, you should be able to simulate our robot and environment. 
 To do so, run the following commands each in a separate terminal (terminator is very handy for this, you can split the windows with <kbd>ctrl</kbd> + <kbd>shift</kbd> + <kbd>O</kbd> and <kbd>ctrl</kbd> + <kbd>shift</kbd> + <kbd>E</kbd> or via right-clicks)
 ```bash
-roscore
-amigo-start
-amigo-free-mode
-amigo-rviz
-amigo-console # and type amigo.<tab>
-robot-console # and type amigo <tab>, e.g "amigo inspect the cabinet" and "amigo bring the coke to the dinner_table"
+roscore           # The central ROS server
+amigo-start       # Run basic Amigo software, no autonomy yet
+amigo-free-mode   # Run autonomy-supporting software
+amigo-rviz        # RViz is the Ros VIZualization software, to see what the robot (thinks it) is seeing. 
+amigo-console     # and type amigo.<tab> to command Amigo's bodyparts directly
+robot-console     # and type amigo <tab>, e.g "amigo inspect the cabinet" and "amigo bring the coke to the dinner_table"
 ``` 
-in the RViz windows, you can see the robot and give it pose estimates and navigation goals. 
+in the RViz window, you can see the robot and give it pose estimates (tell it where it is in the map in case it doesn;t know) and navigation goals (tell it to go somewhere). 
 
 Or, to start a predefined RoboCup@Home challenge:
 ```bash

@@ -1,6 +1,6 @@
 Our robots, [AMIGO](http://roboticopenplatform.org/wiki/AMIGO) and [SERGIO](http://roboticopenplatform.org/wiki/Main_Page#SERGIO) run using ROS. We run ROS on top of Ubuntu Linux. 
 
-Get get started, you can either install our software but that can be a hassle even though we try to make it as easy as possible. If you can get a hold of a computer running our software already, please see 'Make the robot do stuff!' below, first. 
+Get get started, you can either install our software but that can be a hassle even though we try to make it as easy as we can. If you can get a hold of a computer running our software already, please first see [Make the robot do stuff!](https://github.com/tue-robotics/tue-robotics.github.io/wiki/Getting-started#make-the-robot-do-stuff) below. 
 
 # Install our software
 1. To get started, install your laptop with [Ubuntu 16.04 64-bit](https://uec-images.ubuntu.com/releases/16.04/release/)

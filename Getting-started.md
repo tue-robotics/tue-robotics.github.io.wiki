@@ -1,5 +1,8 @@
 Our robots, [AMIGO](http://roboticopenplatform.org/wiki/AMIGO) and [SERGIO](http://roboticopenplatform.org/wiki/Main_Page#SERGIO) run using ROS. We run ROS on top of Ubuntu Linux. 
 
+Get get started, you can either install our software but that can be a hassle even though we try to make it as easy as possible. If you can get a hold of a computer running our software already, please see 'Make the robot do stuff!' below, first. 
+
+# Install our software
 1. To get started, install your laptop with [Ubuntu 16.04 64-bit](https://uec-images.ubuntu.com/releases/16.04/release/)
 2. Once that is done, you can install [ROS Kinetic on your Ubuntu system](http://wiki.ros.org/kinetic/Installation/Ubuntu). 
 3. If this is your first time using ROS, its good to try out some of the [tutorials on ROS](http://wiki.ros.org/). 
@@ -20,7 +23,7 @@ Update and build:
 tue-get update
 tue-make
 ```
-
+# Make the robot do stuff!
 Once everything is installed, you should be able to simulate our robot and environment. 
 To do so, run the following commands each in a separate terminal (terminator is very handy for this, you can split the windows with <kbd>ctrl</kbd> + <kbd>shift</kbd> + <kbd>O</kbd> and <kbd>ctrl</kbd> + <kbd>shift</kbd> + <kbd>E</kbd> or via right-clicks)
 ```bash

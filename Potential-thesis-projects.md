@@ -5,3 +5,7 @@ Consider how long it takes to open a (specific) door.
 2. Figure out how to open linear and revolving doors, maybe using reinforcement learning in simulation and then transfer to reality. 
 
 3. View planning: which viewpoint(s) to take to be reasonably sure you've seen everything or something is really not there. 
+
+4. Manipulation in a cluttered environment using local obstacle tracking. 
+
+5. Generic door opener based on lazy manipulation.

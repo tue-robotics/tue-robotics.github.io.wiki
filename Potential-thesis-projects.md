@@ -6,6 +6,8 @@ Consider how long it takes to open a (specific) door.
 
 3. View planning: which viewpoint(s) to take to be reasonably sure you've seen everything or something is really not there. 
 
+From a research perspective, robustness is a very interesting subject. This could be formulated as a project through f.e.:
+
 4. Manipulation in a cluttered environment using local obstacle tracking. 
 
 5. Generic door opener based on lazy manipulation.

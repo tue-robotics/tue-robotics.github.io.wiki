@@ -18,6 +18,7 @@ If you are a TU/e student, chances are you spent a lot of time with Matlab on Wi
 ```bash
 source <(wget -O- https://raw.githubusercontent.com/tue-robotics/tue-env/master/installer/scripts/bootstrap-ros-kinetic)
 tue-get install tue-dev
+tue-get install hero-dev-full
 source ~/.bashrc
 ```
 
@@ -32,8 +33,10 @@ tue-get update
 tue-make
 ```
 # Make the robot do stuff!
-Once everything is installed, you should be able to simulate our robot and environment. 
+Once everything is installed, you should be able to simulate our robots and environment. 
 To do so, run the following commands each in a separate terminal (terminator is very handy for this, you can split the windows with <kbd>ctrl</kbd> + <kbd>shift</kbd> + <kbd>O</kbd> and <kbd>ctrl</kbd> + <kbd>shift</kbd> + <kbd>E</kbd> or via right-clicks)
+
+(Replace `amigo` with `hero` if you want to use that robot)
 ```bash
 roscore           # The central ROS server
 amigo-start       # Run basic Amigo software, no autonomy yet

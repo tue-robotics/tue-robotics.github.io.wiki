@@ -11,21 +11,20 @@ If you are a TU/e student, chances are you spent a lot of time with Matlab on Wi
 5. [tue-env](https://github.com/tue-robotics/tue-env), which is a collection of linux commandline aliases etc to make working with our software a bit easier. 
 
 # Install our software
-1. To get started, install your laptop with [Ubuntu 16.04 64-bit](https://uec-images.ubuntu.com/releases/16.04/release/)
-2. Once that is done, you can install [ROS Kinetic on your Ubuntu system](http://wiki.ros.org/kinetic/Installation/Ubuntu). 
+1. To get started, install your laptop with [Ubuntu 20.04 64-bit](https://uec-images.ubuntu.com/releases/20.04/release/). If you do not have a dedicated laptop for ubuntu you can create a [dual boot](https://www.itzgeek.com/post/how-to-install-ubuntu-20-04-alongside-with-windows-10-in-dual-boot/) and install ubuntu alongside windows.
+2. Once that is done, you can install [ROS Noetic on your Ubuntu system](http://wiki.ros.org/noetic/Installation/Ubuntu). 
 3. If this is your first time using ROS, its good to try out some of the [tutorials on ROS](http://wiki.ros.org/). 
 4. If you are comfortable with ROS, then it's time to install our software. For that we have a big script: 
 ```bash
 source <(wget -O- https://raw.githubusercontent.com/tue-robotics/tue-env/master/installer/scripts/bootstrap-ros-kinetic)
-tue-get install tue-dev
-tue-get install hero-dev-full
+tue-get install hero-dev
 source ~/.bashrc
 ```
 
 This script installs everything you need, from various tools like git and terminator to most of our ROS packages.
 
-(If you get an error "~/ros/kinetic/dev/devel/setup.bash not found"
-then run catkin_make manually in "~/ros/kinetic/system" and "~/ros/kinetic/dev")
+(If you get an error "~/ros/noetic/dev/devel/setup.bash not found"
+then run catkin_make manually in "~/ros/noetic/system" and "~/ros/noetic/dev")
 
 Update and build:
 ```

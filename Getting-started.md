@@ -38,24 +38,24 @@ To do so, run the following commands each in a separate terminal (terminator is 
 (Replace `amigo` with `hero` if you want to use that robot)
 ```bash
 roscore           # The central ROS server
-amigo-start       # Run basic Amigo software, no autonomy yet
-amigo-free-mode   # Run autonomy-supporting software
-amigo-rviz        # RViz is the Ros VIZualization software, to see what the robot (thinks it) is seeing. 
-amigo-console     # and type amigo.<tab> to command Amigo's bodyparts directly
-robot-console     # and type amigo <tab>, e.g "amigo inspect the cabinet" and "amigo bring the coke to the dinner_table"
+hero-start       # Run basic Hero software, no autonomy yet
+hero-free-mode   # Run autonomy-supporting software
+hero-rviz        # RViz is the Ros VIZualization software, to see what the robot (thinks it) is seeing. 
+hero-console     # and type hero.<tab> to command Hero's bodyparts directly
+robot-console     # and type hero <tab>, e.g "hero inspect the cabinet" and "hero bring the coke to the dinner_table"
 ``` 
 in the RViz window, you can see the robot and give it pose estimates (tell it where it is in the map in case it doesn;t know) and navigation goals (tell it to go somewhere). 
 
 Or, to start a predefined RoboCup@Home challenge:
 ```bash
 roscore
-amigo-start
-amigo-challenge-<tab> # e.g. amigo-challenge-storing-groceries
-amigo-rviz
+hero-start
+hero-challenge-<tab> # e.g. amigo-challenge-storing-groceries
+hero-rviz
 ``` 
 There are various challenges, such as "Storing groceries", "Help-me-carry", "Speech and Person Recognition" and a bunch more. Implementations and README-files are at [tue_robocup](https://github.com/tue-robotics/tue_robocup)
 
-When Amigo asks something in the simulation, you can reply via 
+When Hero asks something in the simulation, you can reply via 
 ```bash
-amigo-hear yes
+hero-hear yes
 ``` for example. 

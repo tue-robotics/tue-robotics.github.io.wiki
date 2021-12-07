@@ -1,13 +1,10 @@
-As is mentioned [here](https://github.com/tue-robotics/tue-robotics.github.io/wiki/Starting-up-and-shutting-down-AMIGO), a lot of 'standard' software is started on the robot upon boot. Nevertheless, the software described is not sufficient to have the robot operating autonomously.
+To start the hardware of HERO, please refer [here](https://github.com/tue-robotics/tue-robotics.github.io/wiki/Starting-up-and-shutting-down-HERO)
+As is mentioned [here](https://github.com/tue-robotics/tue-robotics.github.io/wiki/Starting-up-and-shutting-down-AMIGO), a lot of software is started on AMIGO upon boot. Nevertheless, for both robots the software described is not sufficient to have the robot operating autonomously.
 
-The world model, localization and navigation modules etc. enabling this are started in a single launch file that is commonly (and incorrectly) referred to as 'middleware'. There are three launch files that are relevant for demo purposes (see 'amigo_bringup/launch/state_machines/README.md'):
-* free_mode.launch: this launches ED with localization. Therefore, it entirely depends on the environment in which this is used.
-* demo_intern.launch: launches gmapping and ED without localization but with the RoboCup plugin. The furniture objects that are present in the 'robotics_testlabs' environment can be swiped into the world model.
-* demo_mode.launch: launches gmapping and ED without localization but with the RoboCup plugin. The furniture objects that are typically taken to external demos can be swiped into the world model.
-
-By default, demo_mode.launch is launched on amigo2 upon startup. If you want to change this:
-* Logon to amigo2: ```sshamigo2```
-* On amigo2, start the launch file that you want using the provided function: ```amigo-free-mode```, ```amigo-demo-intern```, ```amigo-demo-mode```.
+The world model, localization and navigation modules etc. enabling this are started in a single launch file that is commonly (and incorrectly) referred to as 'middleware'. There are three launch files that are relevant for demo purposes (see [amigo_bringup](https://github.com/tue-robotics/amigo_bringup/tree/master/launch/state_machines) and [hero_bringup](https://github.com/tue-robotics/hero_bringup/tree/master/launch/state_machines)):
+* free_mode.launch: this launches ED with localization. Therefore it relies on the environment in which this is used. default is the Testlab.
+* demo_intern.launch: launches ED with localization but with the RoboCup plugin. The furniture objects that are present in the 'robotics_testlabs' environment can be swiped into the world model.
+* demo_extern.launch: launches gmapping and ED without localization but with the RoboCup plugin. The furniture objects that are typically taken to external demos can be swiped into the world model.
 
 Now you can do stuff using the [user interfaces](https://github.com/tue-robotics/tue-robotics.github.io/wiki/user-interfaces)
 

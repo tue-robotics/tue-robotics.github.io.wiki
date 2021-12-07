@@ -8,7 +8,7 @@ If you are a TU/e student, chances are you spent a lot of time with Matlab on Wi
 2. ROS: Follow a few [ROS tutorials](https://wiki.ros.org/ROS/Tutorials) so you know how a ROS node works, roughly how to set one up and to debug one. Figure out what Actions are in ROS, how to call a service etc.
 3. [Git](https://www.atlassian.com/git/tutorials), the version control system. We use this extensively to keep track of changes etc. Know how to commit your changes in easily understood chunks and propose a Pull Request with them. 
 4. [Python](https://www.python.org) is the programming language used from most of our higher-level decision making software. Know what objects, classes, methods etc are, how to iterate over a collection. 
-5. [tue-env](https://github.com/tue-robotics/tue-env), which is a collection of linux commandline aliases etc to make working with our software a bit easier. 
+5. [tue-env](https://github.com/tue-robotics/tue-env#tue-env), which is a collection of linux commandline aliases etc to make working with our software a bit easier. 
 
 # Install our software
 1. To get started, install your laptop with [Ubuntu 20.04 64-bit](https://uec-images.ubuntu.com/releases/20.04/release/). If you do not have a dedicated laptop for ubuntu you can create a [dual boot](https://www.itzgeek.com/post/how-to-install-ubuntu-20-04-alongside-with-windows-10-in-dual-boot/) and install ubuntu alongside windows.

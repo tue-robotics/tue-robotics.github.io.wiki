@@ -35,7 +35,7 @@ tue-make
 Once everything is installed, you should be able to simulate our robots and environment. 
 To do so, run the following commands each in a separate terminal (terminator is very handy for this, you can split the windows with <kbd>ctrl</kbd> + <kbd>shift</kbd> + <kbd>O</kbd> and <kbd>ctrl</kbd> + <kbd>shift</kbd> + <kbd>E</kbd> or via right-clicks)
 
-(Replace `amigo` with `hero` if you want to use that robot)
+(Replace `hero` with `amigo` if you want to use that robot)
 ```bash
 roscore           # The central ROS server
 hero-start       # Run basic Hero software, no autonomy yet

@@ -60,3 +60,5 @@ When Hero asks something in the simulation, you can reply via the command line
 hero-hear yes
 ```
  for example. 
+
+To work with the actual robot please see the tutorials for [starting HERO](https://github.com/tue-robotics/tue-robotics.github.io/wiki/Starting-up-and-shutting-down-HERO) and [experimenting with HERO](https://github.com/tue-robotics/tue-robotics.github.io/wiki/Experimenting-with-HERO)

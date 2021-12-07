@@ -55,7 +55,8 @@ hero-rviz
 ``` 
 There are various challenges, such as "Storing groceries", "Help-me-carry", "Speech and Person Recognition" and a bunch more. Implementations and README-files are at [tue_robocup](https://github.com/tue-robotics/tue_robocup)
 
-When Hero asks something in the simulation, you can reply via 
-```bash
+When Hero asks something in the simulation, you can reply via the command line
+```
 hero-hear yes
-``` for example. 
+```
+ for example. 

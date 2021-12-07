@@ -33,4 +33,4 @@ Make sure that every terminal is stopped with Ctrl+c. Then press every power but
 
 # Further Tutorials
 Usually, it is also necessary to start the middle-level planning and control systems and possibly a challenge. Hereto, go to
-[AMIGO Middleware](https://github.com/tue-robotics/tue-robotics.github.io/wiki/Middleware)
+[Middleware](https://github.com/tue-robotics/tue-robotics.github.io/wiki/Middleware)

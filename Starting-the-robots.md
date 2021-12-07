@@ -1,4 +1,14 @@
-# Basic rules
+# HERO Basic rules
+AMIGO's natural habitat is the TU/e testlab. Please note that the testlab is used for testing, it is not a storage room!
+Before starting, the following items (at location) should be acquired:
+* HERO
+* Emergency switches
+    * Wireless
+    * Wired (on HERO's back)
+    * **When HERO's hardware is enabled (emergency button released) 1 person is responsible for holding the wireless emergency button. This person must never leave HERO unattended.**
+* DevPC or PC with communication to HERO (there is a PC in the lab) (for demos you can take a DevPC and router from the lab)
+
+# AMIGO Basic rules
 AMIGO's natural habitat is the TU/e testlab. Please note that the testlab is used for testing, it is not a storage room!
 Before starting, the following items (at location) should be acquired:
 * AMIGO

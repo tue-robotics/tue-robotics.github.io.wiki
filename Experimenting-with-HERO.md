@@ -2,7 +2,7 @@
 If you want to gather raw (unprocessed) sensordata there are various ways of doing so. This tutorial will recommend a recommended method for each sensor
 
 ## rosbag record
-As a general note, [rosbag](http://wiki.ros.org/rosbag) can be used to easily save data as long as it is passed over a topic. The topics for the sensors on HERO are: ****#TODO check all of these****
+As a general note, [rosbag](http://wiki.ros.org/rosbag) can be used to easily save data as long as it is passed over a topic. The topics for the sensors on HERO are
 * laser range finder: 
     * raw: /hero/base_scan
     * filtered: /hero/base_laser/scan

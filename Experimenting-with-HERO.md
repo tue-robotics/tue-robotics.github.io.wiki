@@ -1,5 +1,5 @@
 # Gathering Sensor Data
-If you want to gather raw (unprocessed) sensordata there are various ways of doing so. This tutorial will recommend a recommended method for each sensor
+If you want to gather raw (unprocessed) sensordata there are various ways of doing so. This tutorial will recommend some methods for each sensor
 
 ## rosbag record
 As a general note, [rosbag](http://wiki.ros.org/rosbag) can be used to easily save data as long as it is passed over a topic. The topics for the sensors on HERO are

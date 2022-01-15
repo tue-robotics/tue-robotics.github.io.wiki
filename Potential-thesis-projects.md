@@ -51,6 +51,8 @@ A service robot should be able to deliver drinks without spilling. The question 
 If it is possible, under what conditions can this task be accomplished? What sensing and monitoring are required to ensure no spillage occurs.
 If this is not possible using current hardware, what changes should be made to the hardware of the robot.
 
+Initial testing seems to suggest that reducing the maximum acceleration of the local planner helps with spilling. However even with a glass half full this was not enough to prevent spilling entirely. Another aspect to take into account is that the robot will vibrate harder when driving at high speeds. One could look into how hard the hand is vibrating. Perhaps we can use the force torque sensor in the robots hand to detect this, or perhaps an external sensor is needed. 
+
 ### Cutlery recognition and manipulation
 Our service robot will need to be able to set a table. Due to our current method of object segmentation cutlery is currently not detected. We will need to find a way to recognise cutlary to work with it.
 Our current grasping pipeline is also not capable of picking up and placing cutlery. Once cutlery is detected, what changes need to be made to the grapsing pipeline to enable us to manipulate cutlery?

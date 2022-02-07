@@ -6,7 +6,7 @@
 
 ### HP Pavilion 15-ec2530nd (November 2021)
 
-If your computer gets into a boot loop after installation, boot your computer into recovery mode. Connect it by ethernet. Once in the recovery menu, enable network connection and then open a root terminal. Now add the cuda apt sources and install the nvidia-driver. After a reboot, the boot loop should be fixed.
+If your computer gets into a boot loop after installation, boot your computer into recovery mode. Connect it by ethernet. Once in the recovery menu, enable network connection and then open a root terminal. Now add the cuda apt sources and install the nvidia-driver. See the first two steps of [GPU Driver](#gpu-driver). After a reboot, the boot loop should be fixed.
 
 #### Wi-Fi Driver
 

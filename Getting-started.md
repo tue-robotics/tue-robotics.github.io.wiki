@@ -14,9 +14,8 @@ If you are a TU/e student, chances are you spent a lot of time with Matlab on Wi
 1. To get started, install your laptop with [Ubuntu 20.04 64-bit](https://uec-images.ubuntu.com/releases/20.04/release/). If you do not have a dedicated laptop for ubuntu you can create a [dual boot](https://www.itzgeek.com/post/how-to-install-ubuntu-20-04-alongside-with-windows-10-in-dual-boot/) and install ubuntu alongside windows.
 2. Once that is done, you can install [ROS Noetic on your Ubuntu system](http://wiki.ros.org/noetic/Installation/Ubuntu). 
 3. If this is your first time using ROS, its good to try out some of the [tutorials on ROS](http://wiki.ros.org/). 
-4. If you are comfortable with ROS, then it's time to install our software. For that we have a big script: 
-```bash
-source <(wget -O- https://raw.githubusercontent.com/tue-robotics/tue-env/master/installer/scripts/bootstrap-ros-kinetic)
+4. If you are comfortable with ROS, then it's time to install our software. For that follow the install instructions on [tue-env](https://github.com/tue-robotics/tue-env#installation) and install the target hero-dev.
+```
 tue-get install hero-dev
 source ~/.bashrc
 ```

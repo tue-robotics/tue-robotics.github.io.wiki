@@ -64,7 +64,7 @@ This does require a reboot. During the reboot a blue menu shows up. Change the s
 Now the new kernel can be installed by the following command:
 
 ```bash
-sudo apt-get isntall linux-generic-5.16
+sudo apt-get install linux-generic-5.16
 ```
 
 After a reboot the new kernel should be in use. You can check this with command provided above.

@@ -59,3 +59,16 @@ Our current grasping pipeline is also not capable of picking up and placing cutl
 
 ### Table modeling 2.0
 Previous research allows us to model a table using data from the rgbd camera. We would like to develop this further.
+
+
+### Tasks proposed by residents of care facilities and their caretakers
+- Pushing a wheelchair
+- Moving chesspieces 
+- Open a fridge
+   - Take something from the fridge
+- Make tea
+- Mop the floor
+- Assist in the supermarket
+- Get a bottle of shampoo from the bathroom
+- Open a can
+

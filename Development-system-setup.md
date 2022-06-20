@@ -35,7 +35,7 @@ sudo add-apt-repository "deb https://developer.download.nvidia.com/compute/cuda/
 Now install the newest NVIDIA driver
 
 ```bash
-sudo apt-get install nvidia-drivers-510 # Most current one at moment of writing
+sudo apt-get install nvidia-driver-510 # Most current one at moment of writing
 ```
 
 The NVIDIA driver(dedicated GPU) and AMD driver(Integrated GPU) can cause some freeze. To fix this update the kernel to minimal 5.16. You can check your kernel version by

@@ -112,6 +112,17 @@ _Na de demo vragen we of alles duidelijk was en of er nog vragen zijn. Na het be
 
 _Het is de bedoeling dat dit een levendige demo is. Als jullie bij het geven van een demo merken dat bepaalde dingen ontbreken of juist in te grote mate aanwezig zijn horen we dit graag. Overige tips of op- en/of aanmerkingen zijn ook van harte welkom!_
 
+## Loop DEMO
+The Loop demo is excellent if you are at an event where many people will be walking by. This will start a loop of HERO picking up an object and handing it to an operator (you). To start this demo
+1. Start up the robot hardware
+2. On hero2 start hero-demo-loop
+3. Using rViz, drive around to fill the gmapping map.
+4. Using the ed_gui_server fit a dinner_table into the worldmodel.
+5. navigate the robot to where you want the handover to take place.
+6. start the demo using 'rosrun demo_loop demo_loop.py'
+
+The robot should now begin running back and forth between the dinner_table and you. The only thing you need to do is put the coke back after the handover. 
+
 ## F.A.Q.
 
 

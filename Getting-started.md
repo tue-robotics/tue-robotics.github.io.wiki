@@ -12,8 +12,13 @@ If you are a TU/e student, chances are you spent a lot of time with Matlab on Wi
 
 # Install our software
 1. To get started, install your laptop with [Ubuntu 20.04 64-bit](https://uec-images.ubuntu.com/releases/20.04/release/). If you do not have a dedicated laptop for ubuntu you can create a [dual boot](https://www.itzgeek.com/post/how-to-install-ubuntu-20-04-alongside-with-windows-10-in-dual-boot/) and install ubuntu alongside windows.
-2. You should let github know of your laptop by adding an [ssh key](https://docs.github.com/en/github/authenticating-to-github/adding-a-new-ssh-key-to-your-github-account) to your account.
-3. It's time to install our software. For that follow the install instructions on [tue-env](https://github.com/tue-robotics/tue-env#installation) and install the target hero-dev.
+2. Update your ubuntu using
+```
+sudo apt-get update
+sudo apt-get upgrade
+```
+3. You should let github know of your laptop by adding an [ssh key](https://docs.github.com/en/github/authenticating-to-github/adding-a-new-ssh-key-to-your-github-account) to your account.
+4. It's time to install our software. For that follow the install instructions on [tue-env](https://github.com/tue-robotics/tue-env#installation) and install the target hero-dev.
 ```
 tue-get install hero-dev
 source ~/.bashrc

@@ -4,6 +4,7 @@
 - [Run HERO](#run-hero)
   - [Locally](#locally)
   - [Using the real robot](#using-the-real-robot)
+    - [Using the web UI](#using-the-web-ui)
 - [Basic robot functions](#basic-robot-functions)
   - [Use HERO](#use-hero)
   - [Send queries to the robot](#send-queries-to-the-robot)
@@ -87,6 +88,15 @@ Every command you run now will directly be executed on hero1 or hero2.
 
 *Note: if you split your terminal, the new pane will NOT be connected to HERO through SSH and will have to connect again for that pane.*
 
+### Using the web UI
+
+You can also control HERO through the web UI, which is very intuitive.
+
+For this, connect to `hero1` on port `5000` through a web browser:
+
+```
+http://hero1.local:8000/
+```
 
 # Basic robot functions
 

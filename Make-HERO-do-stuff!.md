@@ -166,7 +166,8 @@ Execute commands in the section [use HERO](#use-hero), followed by:
 
 ```bash
 hero-free-mode  # Keep this terminal located, here is where all the logs from HERO are going to appear!
-python3 /path/to/script.py
+python3 /path/to/script.py # For python scripts
+./script                   # For other executables (don't forget to make it executable by running `chmod +x path/to/script`!!)
 ```
 
 # ROS-specific

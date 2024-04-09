@@ -68,7 +68,7 @@ To do this, you just need to have the software installed following the wiki page
 
 ## Using the real robot
 
-For this, you will first have to start the hardware and connect to HERO. You can refer to the wiki page [starting HERO](https://github.com/tue-robotics/tue-robotics.github.io/wiki/Starting-up-and-shutting-down-HERO).
+For this, you will first have to start the hardware and connect to HERO. You can refer to the wiki page [starting HERO](https://github.com/tue-robotics/tue-robotics.github.io/wiki/Starting-up-and-shutting-down-HERO) and if you want more details for experimenting with HERO: [experimenting with HERO](https://github.com/tue-robotics/tue-robotics.github.io/wiki/Experimenting-with-HERO).
 
 Once you succesfully started HERO on, you can SSH into it (ask any team mamber for the login passwords):
 

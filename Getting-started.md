@@ -34,3 +34,7 @@ Update and build:
 tue-get update
 tue-make
 ```
+
+# Make the robot do stuff!
+
+Continue to [Make HERO do stuff!](https://github.com/tue-robotics/tue-robotics.github.io/wiki/Make-HERO-do-stuff!).

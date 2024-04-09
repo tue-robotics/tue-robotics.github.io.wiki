@@ -76,3 +76,7 @@ sudo prime-select on-demand
 ```
 
 If you like to run it on NVIDIA only change `on-demand` by `nvidia`. For only intergrated GPU use `intel` (Yes, even on machines with AMD CPU).
+
+## Developing the robot
+
+Continue to [Developing HERO](https://github.com/tue-robotics/tue-robotics.github.io/wiki/Developing-HERO)

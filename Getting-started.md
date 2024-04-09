@@ -1,6 +1,6 @@
 Our robots, [AMIGO](http://roboticopenplatform.org/wiki/AMIGO) and [SERGIO](http://roboticopenplatform.org/wiki/Main_Page#SERGIO) and [HERO](https://www.toyota-global.com/innovation/partner_robot/robot/) run using ROS. We run ROS on top of Ubuntu Linux. 
 
-Get get started, you can either install our software but that can be a hassle even though we try to make it as easy as we can. If you can get a hold of a computer running our software already, please first see [Make the robot do stuff!](https://github.com/tue-robotics/tue-robotics.github.io/wiki/Getting-started#make-the-robot-do-stuff) below. 
+Get get started, you can either install our software but that can be a hassle even though we try to make it as easy as we can. If you can get a hold of a computer running our software already, please first see [Make HERO do stuff!](https://github.com/tue-robotics/tue-robotics.github.io/wiki/Make-HERO-do-stuff!).
 
 # Get up to speed
 If you are a TU/e student, chances are you spent a lot of time with Matlab on Windows. To get to the point where you can contribute to improving our robots, there are a few things to learn from there:
@@ -34,34 +34,3 @@ Update and build:
 tue-get update
 tue-make
 ```
-# Make the robot do stuff!
-Once everything is installed, you should be able to simulate our robots and environment. 
-To do so, run the following commands each in a separate terminal (terminator is very handy for this, you can split the windows with <kbd>ctrl</kbd> + <kbd>shift</kbd> + <kbd>O</kbd> and <kbd>ctrl</kbd> + <kbd>shift</kbd> + <kbd>E</kbd> or via right-clicks)
-
-(Replace `hero` with `amigo` if you want to use that robot)
-```bash
-roscore           # The central ROS server
-hero-start       # Run basic Hero software, no autonomy yet
-hero-free-mode   # Run autonomy-supporting software
-hero-rviz        # RViz is the Ros VIZualization software, to see what the robot (thinks it) is seeing. 
-hero-console     # and type hero.<tab> to command Hero's bodyparts directly
-robot-console     # and type hero <tab>, e.g "hero inspect the cabinet" and "hero bring the coke to the dinner_table"
-``` 
-in the RViz window, you can see the robot and give it pose estimates (tell it where it is in the map in case it doesn;t know) and navigation goals (tell it to go somewhere). 
-
-Or, to start a predefined RoboCup@Home challenge:
-```bash
-roscore
-hero-start
-hero-challenge-<tab> # e.g. amigo-challenge-storing-groceries
-hero-rviz
-``` 
-There are various challenges, such as "Storing groceries", "Help-me-carry", "Speech and Person Recognition" and a bunch more. Implementations and README-files are at [tue_robocup](https://github.com/tue-robotics/tue_robocup)
-
-When Hero asks something in the simulation, you can reply via the command line
-```
-hero-hear yes
-```
- for example. 
-
-To work with the actual robot please see the tutorials for [starting HERO](https://github.com/tue-robotics/tue-robotics.github.io/wiki/Starting-up-and-shutting-down-HERO) and [experimenting with HERO](https://github.com/tue-robotics/tue-robotics.github.io/wiki/Experimenting-with-HERO)

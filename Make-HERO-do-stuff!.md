@@ -57,7 +57,7 @@ hero-say "msg"       # Make HERO speak "msg" out loud
 
 Once everything is installed, you should be able to simulate our robots and environment. To do so, run the following commands each in a separate terminal (terminator is very handy for this, you can split the windows with `ctrl` + `shift` + `O` and `ctrl` + `shift` + `E` or via right-clicks).
 
-To run HERO fortware, you can either:
+To run HERO software, you can either:
 
 1. Run locally in a simulation
 2. Run directly on the robot
@@ -70,7 +70,7 @@ To do this, you just need to have the software installed following the wiki page
 
 For this, you will first have to start the hardware and connect to HERO. You can refer to the wiki page [starting HERO](https://github.com/tue-robotics/tue-robotics.github.io/wiki/Starting-up-and-shutting-down-HERO) and if you want more details for experimenting with HERO: [experimenting with HERO](#experimenting-with-hero).
 
-Once you succesfully started HERO on, you can SSH into it (ask any team mamber for the login passwords):
+Once you successfully started HERO on, you can SSH into it (ask any team member for the login passwords):
 
 ```bash
 sshhero1    # SSH into the actual robot itself (hero1)
@@ -139,8 +139,9 @@ Execute commands in the section [use HERO](#use-hero), followed by any of these 
 
 ```bash
 sshhero2            # If running in real HERO
-hero-open-gripper   # Opens the gripper
-hero-close-gripper  # Closes the gripper
+
+# Then, run any command such as:
+hero-open-gripper
 ```
 
 Or from `hero-console`, execute in order:

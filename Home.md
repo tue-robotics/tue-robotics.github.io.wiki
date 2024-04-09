@@ -10,4 +10,4 @@ Checkout [this page](https://github.com/tue-robotics/tue-robotics.github.io/wiki
 
 At the setup days of a RoboCup event, checkout [this page](https://github.com/tue-robotics/tue-robotics.github.io/wiki/RoboCup-Tournament-Setup) to know what you have to do.
 
-If you are a student getting started with the robot checkout [how to start the robot](https://github.com/tue-robotics/tue-robotics.github.io/wiki/Starting-up-and-shutting-down-HERO) and [how to gather data from the robot](https://github.com/tue-robotics/tue-robotics.github.io/wiki/Experimenting-with-HERO)
+If you are a student getting started with the robot checkout [how to start the robot](https://github.com/tue-robotics/tue-robotics.github.io/wiki/Starting-up-and-shutting-down-HERO) and [how to use the robot](https://github.com/tue-robotics/tue-robotics.github.io/wiki/Make-HERO-do-stuff!)

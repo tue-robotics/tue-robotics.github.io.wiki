@@ -1,6 +1,6 @@
 Our robots, [AMIGO](http://roboticopenplatform.org/wiki/AMIGO) and [SERGIO](http://roboticopenplatform.org/wiki/Main_Page#SERGIO) and [HERO](https://www.toyota-global.com/innovation/partner_robot/robot/) run using ROS. We run ROS on top of Ubuntu Linux. 
 
-Get get started, you can either install our software but that can be a hassle even though we try to make it as easy as we can. If you can get a hold of a computer running our software already, please first see [Make HERO do stuff!](https://github.com/tue-robotics/tue-robotics.github.io/wiki/Make-HERO-do-stuff!).
+Get get started, you can either install our software but that can be a hassle even though we try to make it as easy as we can. If you can get a hold of a computer running our software already, please first see [Make HERO do stuff!](https://github.com/tue-robotics/tue-robotics.github.io/wiki/Make-HERO-do-stuff!) and [Developing HERO](https://github.com/tue-robotics/tue-robotics.github.io/wiki/Developing-HERO) for tips on how to manage your files.
 
 # Get up to speed
 If you are a TU/e student, chances are you spent a lot of time with Matlab on Windows. To get to the point where you can contribute to improving our robots, there are a few things to learn from there:

@@ -12,7 +12,7 @@
   - [Run a Python script or example](#run-a-python-script-or-example)
 - [ROS-specific](#ros-specific)
 - [Stop running processes](#stop-running-processes)
-- [Experimenting with HERO](#expetimenting-with-hero)
+- [Experimenting with HERO](#experimenting-with-hero)
 
 # Command cheatsheet
 
@@ -69,7 +69,7 @@ To do this, you just need to have the software installed following the wiki page
 
 ## Using the real robot
 
-For this, you will first have to start the hardware and connect to HERO. You can refer to the wiki page [starting HERO](https://github.com/tue-robotics/tue-robotics.github.io/wiki/Starting-up-and-shutting-down-HERO) and if you want more details for experimenting with HERO: [experimenting with HERO](https://github.com/tue-robotics/tue-robotics.github.io/wiki/Experimenting-with-HERO).
+For this, you will first have to start the hardware and connect to HERO. You can refer to the wiki page [starting HERO](https://github.com/tue-robotics/tue-robotics.github.io/wiki/Starting-up-and-shutting-down-HERO) and if you want more details for experimenting with HERO: [experimenting with HERO](#experimenting-with-hero).
 
 Once you succesfully started HERO on, you can SSH into it (ask any team mamber for the login passwords):
 

@@ -11,7 +11,6 @@
   - [Start a challenge](#start-a-challenge)
   - [Run a Python script or example](#run-a-python-script-or-example)
 - [ROS-specific](#ros-specific)
-- [Stop running processes](#stop-running-processes)
 - [Experimenting with HERO](#experimenting-with-hero)
 
 # Command cheatsheet
@@ -191,10 +190,6 @@ rosrun <node>       # Run a node with ROS
 # You can use `grep` to find a specific node/topic:
 rostopic list | grep image_raw
 ```
-
-# Stop running processes
-
-To stop a process in the terminal such as `hero-start`, or similar, you can press `CTRL`+`C` and wait for the process to stop.
 
 # Experimenting with HERO
 

@@ -4,7 +4,7 @@
     - [robot\_skills](#robot_skills)
     - [hero_skills:](#hero_skills)
     - [robot\_smach\_states](#robot_smach_states)
-    - [challenge\_\*](#challenge_)
+    - [Challenges](#challenges)
   - [hmi (Human Machine Interface)](#hmi-human-machine-interface)
   - [ed (Environment Descriptor)](#ed-environment-descriptor)
   - [hero_bringup](#hero-bringup)
@@ -45,8 +45,9 @@ Here, each state has its different outcomes (e.g. for navigation state machines,
 
 Each state is passed an instance of the Robot-class from the tue-robotics/robot_skills-package. The actions called via the robot_smach_states are implemented and executed via such a Robot-object.
 
-### challenge_*
+### Challenges
 
+Their format is `challenge_<name of challenge>`.
 Higher level of code for each challenge. Each challenge is build using state machines from [robot_smach_states](#robot_smach_states) and putting them together to make the robot do a more complex task.
 
 

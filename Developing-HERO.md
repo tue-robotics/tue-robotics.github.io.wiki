@@ -1,13 +1,78 @@
 # Table of Contents
+- [Code Hierarchy](#code-hierarchy)
+  - [tue\_robocup](#tue_robocup)
+    - [robot\_skills](#robot_skills)
+    - [hero_skills:](#hero_skills)
+    - [robot\_smach\_states](#robot_smach_states)
+    - [challenge\_\*](#challenge_)
+  - [hmi (Human Machine Interface)](#hmi-human-machine-interface)
+  - [ed (Environment Descriptor)](#ed-environment-descriptor)
+  - [hero_bringup](#hero-bringup)
+  - [More...](#more)
 - [Managing the filesystem](#managing-the-filesystem)
 - [Working with branches](#working-with-branches)
+  - [Branch naming](#branch-naming)
 - [PR Checklist](#pr-checklist)
 
-To develop HERO you will need to know some useful commands to move around the filesystem and develop on all the repositories.
+
+# Code Hierarchy
+
+In this section we will cover the most important repositories from HERO and how they interact with each other:
+There are many repositories and directories available that give the ability to HERO to perform all the tasks!.
+Since it might be confusing at first, here is an overview of some of the most important directories.
+
+## tue_robocup
+
+RoboCup@Home challenge implementations This repository contains the high-level code that TU Eindhoven's AMIGO, HERO and SERGIO robots use to perform RoboCup@Home challenges.
+
+*Note: A challenge is a more complex set of tasks that the robot needs to perform during RoboCup (e.g. for "take out the garbage", the robot must navigate to the trashbins, pick up the trash from inside, and drop it outside of the arena.)*
+
+### robot_skills
+
+Provide interfaces to **all parts of a robot** (its base, arms, head, perception, worldmodel, speech system, etc.).
+A robot is represented via a **robot-object** which can be used by the [robot_smach_states](#robot-smach-states).
+
+### hero_skills: 
+
+[robot_skills](#robot_skills) specific for HERO robot
+
+### robot_smach_states
+
+Library of, indeed, smach states and state machine, built using the SMACH state machine library from ROS.
+There are states concerning **navigation**, **perception**, **world modeling/reasoning**, complex and simple **arm movements**, **speech recognition**, and some more... 
+
+Here, each state has its different outcomes (e.g. for navigation state machines, the outcomes would be something like *'succeeded', 'arrived', 'blocked', 'preempted'*).
+
+Each state is passed an instance of the Robot-class from the tue-robotics/robot_skills-package. The actions called via the robot_smach_states are implemented and executed via such a Robot-object.
+
+### challenge_*
+
+Higher level of code for each challenge. Each challenge is build using state machines from [robot_smach_states](#robot_smach_states) and putting them together to make the robot do a more complex task.
+
+
+## HMI (Human Machine Interface)
+
+This come in play whenever the robot is waiting for an answer (e.g. waiting for the someone to say its name). HMI then triggers all the different servers at once (speech recognition, QR code reader, ...) and waits for an answer. This then returns to the robot the first answer that the HMI servers process succesfully.
+
+
+## ED (Environment Descriptor)
+
+This is a 3D geometric, object-based world representation system for robots. At the moment different ED modules exist which enable robots to localize themselves, update positions of known objects based on recent sensor data, segment and store newly encountered objects and visualize all this through a web-based GUI.
+
+## Hero_bringup
+
+Launch, machine and parameter files required to bringup the HERO robot.
+
+## More...
+
+There are also more specific packets for image regognition and more...
+
 
 # Managing the filesystem
 
-**For devloping our robots, we use Git version control. There are many tutorials in the internet on how to use Git and how it works.**
+To develop HERO you will need to know some useful commands to move around the filesystem and develop on all the repositories.
+
+**For developing our robots, we use Git version control. There are many tutorials in the internet on how to use Git and how it works.**
 
 If installed correctly, all the repositories from `tue-robotics` will be located at: `~/ros/noetic/system/src/<repo>`
 

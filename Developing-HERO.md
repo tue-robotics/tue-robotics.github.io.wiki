@@ -73,7 +73,22 @@ There are also more specific packets such as `image_recognition` and more...
 
 To develop HERO you will need to know some useful commands to move around the filesystem and develop on all the repositories.
 
-**For developing our robots, we use Git version control. There are many tutorials in the internet on how to use Git and how it works.**
+**For developing our robots, we use Git version control. There are many tutorials in the internet on how to use Git and how it works. For the basics:**
+
+```bash
+# Basic workflow to contribute to <repo>
+roscd <repo>
+git checkout -b "<name of new branch>" # Create a branch locally (will be published later)
+# Develop your contribution in your IDE...
+
+git add path/to/file  # Add your changes of a file (or your current directory by setting `.` as the filepath) 
+                      # to git locally (you can add -p to review and select specific blocks of the file to add)
+
+git commit -m "Commit message" # Commit your changes locally with a message, be very brief but descriptive
+git push # Publish your changes to GitHub (You will be able to see your branch in GitHub)
+
+# Create pull request when contribution is ready, see below for details
+```
 
 If installed correctly, all the repositories from `tue-robotics` will be located at: `~/ros/noetic/system/src/<repo>`
 
@@ -82,7 +97,12 @@ To quickly go to a repository, you can run the command `roscd`:
 roscd <repo>    # Example: roscd robot_skills
                 # This will bring you to ~/ros/noetic/system/src/robot_skills
 ```
-As you will probably create and work with many branches possibly in many repositories you have to checkout (change to) those branches individually for every repository that needs it. For this
+As you will probably create and work with many branches possibly in many repositories you have to checkout (change to) those branches individually for every repository that needs it. For this:
+
+```bash
+git checkout -b "<name of new branch>"       # Create a new branch in the current repository
+git checkout "<name of existing branch>"     # Checkout to an existing branch in the current repository
+```
 
 You will also have tue-custom commands to keep eveything up to date and managing the branches, here is a quick overview:
 

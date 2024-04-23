@@ -92,7 +92,7 @@ Every command you run now will directly be executed on hero1 or hero2.
 
 You can also control HERO through the web UI, which is very intuitive.
 
-For this first start the robot and run `hero-free-mode`, then you can connect to `hero1` on port `5000` through a web browser.
+For this first start the robot and run `hero-free-mode`, then you can connect to `hero1` on port `8000` through a web browser.
 
 ```
 http://hero1.local:8000/
@@ -112,7 +112,7 @@ Execute **in order**:
 ###################################
 roscore
 hero-start
-hero-rviz       # Will open a new window with RVIV (don't close the terminal!)
+hero-rviz       # Will open a new window with RVIZ (don't close the terminal!)
 
 ##################################
 ##### REAL ROBOT #################
@@ -123,7 +123,7 @@ hero-core       # BEFORE rviz
 hero-rviz       # Will open a new window with RVIZ (don't close the terminal!)
 ```
 
-In RVIZ, you can the order HERO to move to a place in the world model by clicking the **purple arrow**.
+If you run `hero-free-mode`, in RVIZ, you can the order HERO to move to a place in the world model by clicking the **purple arrow**.
 
 ## Send queries to the robot
 

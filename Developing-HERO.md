@@ -2,12 +2,12 @@
 - [Code Hierarchy](#code-hierarchy)
   - [tue\_robocup](#tue_robocup)
     - [robot\_skills](#robot_skills)
-    - [hero_skills:](#hero_skills)
+    - [hero\_skills](#hero_skills)
     - [robot\_smach\_states](#robot_smach_states)
     - [Challenges](#challenges)
   - [hmi (Human Machine Interface)](#hmi-human-machine-interface)
   - [ed (Environment Descriptor)](#ed-environment-descriptor)
-  - [hero_bringup](#hero-bringup)
+  - [hero\_bringup](#hero-bringup)
   - [More...](#more)
 - [Managing the filesystem](#managing-the-filesystem)
 - [Working with branches](#working-with-branches)
@@ -32,7 +32,7 @@ RoboCup@Home challenge implementations This repository contains the high-level c
 Provide interfaces to **all parts of a robot** (its base, arms, head, perception, worldmodel, speech system, etc.).
 A robot is represented via a **robot-object** which can be used by the [robot_smach_states](#robot-smach-states).
 
-### hero_skills: 
+### hero_skills
 
 [robot_skills](#robot_skills) specific for HERO robot
 

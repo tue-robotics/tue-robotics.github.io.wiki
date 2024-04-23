@@ -192,14 +192,14 @@ Here are some commands that can come in handy:
 
 ```bash
 rosnode list        # Lists all the ROS nodes
-rosnoce info <node>
+rosnode info <node>
 
 rostopic list       # Lists all the ROS topics
 rostopic info <topic>
 
 rosrun <node>       # Run a node with ROS
 
-# You can use `grep` to find a specific node/topic:
+# You can use `grep` to find a specific node/topic (e.g. any topic containing "image_raw"):
 rostopic list | grep image_raw
 ```
 

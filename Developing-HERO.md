@@ -79,6 +79,7 @@ To develop HERO you will need to know some useful commands to move around the fi
 # Basic workflow to contribute to <repo>
 roscd <repo>
 git checkout -b "<name of new branch>" # Create a branch locally (will be published later)
+
 # Develop your contribution in your IDE...
 
 git add path/to/file  # Add your changes of a file (or your current directory by setting `.` as the filepath) 

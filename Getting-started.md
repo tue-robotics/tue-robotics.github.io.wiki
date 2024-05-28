@@ -11,8 +11,11 @@ If you are a TU/e student, chances are you spent a lot of time with Matlab on Wi
 5. [tue-env](https://github.com/tue-robotics/tue-env#tue-env), which is a collection of linux commandline aliases etc to make working with our software a bit easier. 
 
 # Install our software
-1. To get started, install your laptop with [Ubuntu 20.04 64-bit](https://uec-images.ubuntu.com/releases/20.04/release/). If you do not have a dedicated laptop for ubuntu you can create a [dual boot](https://www.itzgeek.com/post/how-to-install-ubuntu-20-04-alongside-with-windows-10-in-dual-boot/) and install ubuntu alongside windows.
-2. Update your ubuntu using
+1. To get started, install your laptop with [Ubuntu 20.04 64-bit](https://uec-images.ubuntu.com/releases/20.04/release/). If you do not have a dedicated laptop for Ubuntu you can create a [dual boot](https://www.itzgeek.com/post/how-to-install-ubuntu-20-04-alongside-with-windows-10-in-dual-boot/) and install ubuntu alongside windows.
+
+**Note: Make sure you allocate at least 100GB for Ubuntu**
+
+2. Update your Ubuntu using
 ```
 sudo apt-get update
 sudo apt-get upgrade
@@ -25,9 +28,6 @@ source ~/.bashrc
 ```
 
 This script installs everything you need, from various tools like git and terminator to most of our ROS packages.
-
-(If you get an error "~/ros/noetic/dev/devel/setup.bash not found"
-then run catkin_make manually in "~/ros/noetic/system" and "~/ros/noetic/dev")
 
 Update and build:
 ```

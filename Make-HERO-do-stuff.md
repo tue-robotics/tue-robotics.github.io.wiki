@@ -78,6 +78,13 @@ sshhero1    # SSH into the actual robot itself (hero1)
 sshhero2    # SSH into the robot laptop (hero2)
 ```
 
+If these don't work, try:
+```bash
+ssh amigo@hero1.local
+# or for hero 2
+ssh amigo@hero2.local
+```
+
 <hr>
 
 To run HERO software such as challenges or scripts in Python you will need to connect to **HERO2** and not HERO1.

@@ -31,7 +31,7 @@ cat ~/.ssh/id_rsa.pub  # Get contents of public key
 ```
 Now open settings in your GitHub account and add an ssh key. In the key value you can paste the whole output of the previous command
 
-4. It's time to install our software. For that follow the install instructions on [tue-env](https://github.com/tue-robotics/tue-env#installation) and install the target hero-dev.
+4. It's time to install our software. For that follow the **bootstrap** instructions for **ROS1** on [tue-env](https://github.com/tue-robotics/tue-env#installation) and install the target hero-dev as follows:
 ```
 tue-get install hero-dev
 source ~/.bashrc

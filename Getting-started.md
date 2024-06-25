@@ -20,7 +20,18 @@ If you are a TU/e student, chances are you spent a lot of time with Matlab on Wi
 sudo apt-get update
 sudo apt-get upgrade
 ```
-3. You should let github know of your laptop by adding an [ssh key](https://docs.github.com/en/github/authenticating-to-github/adding-a-new-ssh-key-to-your-github-account) to your account.
+3. You should let github know of your laptop by adding an [ssh key](https://docs.github.com/en/github/authenticating-to-github/adding-a-new-ssh-key-to-your-github-account) to your account. For this:
+```bash
+ssh-keygen  # Follow the prompts. It should create a public and a private key
+# By default:
+#  Public key: ~/.ssh/id_rsa.pub
+#  Private key: ~/.ssh/id_rsa (Don't share this!)
+
+cat ~/.ssh/id_rsa.pub  # Get contents of public key
+
+# Now open settings in your GitHub account and add an ssh key. In the key value you can paste the whole output of the previous command
+```
+
 4. It's time to install our software. For that follow the install instructions on [tue-env](https://github.com/tue-robotics/tue-env#installation) and install the target hero-dev.
 ```
 tue-get install hero-dev

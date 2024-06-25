@@ -24,7 +24,7 @@ sudo apt-get upgrade
 ```bash
 ssh-keygen  # Follow the prompts. It should create a public and a private key
 ```
-By default, public key is sabed in `~/.ssh/id_rsa.pub` and private key in `~/.ssh/id_rsa`
+By default, public key is saved in `~/.ssh/id_rsa.pub` and private key in `~/.ssh/id_rsa`
 
 ```bash
 cat ~/.ssh/id_rsa.pub  # Get contents of public key

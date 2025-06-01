@@ -4,7 +4,8 @@
 * Features/UserStories/Task 
 * Features/Tasks
 
-**Example:**
+**Example:** :paperclip: 
+
 **Feature: Update of segmentation**
 * Explore FAST SAM implementation :girl: Mara
 * Explore other runtime environments (TENSOR-RT) :girl: Jia

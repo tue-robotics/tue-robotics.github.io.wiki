@@ -29,8 +29,8 @@ Now you can continue to the [middleware tutorial](https://github.com/tue-robotic
 
 # Shutting Down HERO
 * Make sure that every terminal is stopped with Ctrl+c.
-* Shut down hero2, in a terminal on hero2 type ```sudo halt -p``` or unstrap the laptop and shut down the laptop manually. 
-* Shut down hero1, in a terminal on hero1 type ```hero-shutdown```. This is neccessary properly to shut down the virtual machine running on hero1. When HERO's screen goes blue you may long press the power button to shut down hero1. 
+* Shut down hero2, in a terminal on hero2 type ```sudo shutdown -p``` or unstrap the laptop and shut down the laptop manually. 
+* Shut down hero1, in a terminal on hero1 type ```sudo shutdown -P```. This is neccessary properly to shut down the virtual machine running on hero1. When HERO's screen goes blue you may long press the power button to shut down hero1. 
 * After hero1 is shut down, open up the lid on HERO's back and turn off the main power switch. 
 * If you have not done so already turn off the charger of hero1.
 

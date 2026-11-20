@@ -6,7 +6,7 @@ HERO competed until now in the RoboCup @Home Domestic Standard Platform League (
 
 <img src="https://github.com/user-attachments/assets/f93ca3ca-2fa1-44fd-a92f-42bd09a7a107" alt="HERO head display showing the Tech United logo" width="300" />
 
-    Because HERO is an unmodified standard HSR, Toyota's figures apply to it directly. Exact values that depend on the individual robot (CPU model, joint limits, camera calibration and so on) are read from the robot itself; the section [Reading exact values from the robot](#reading-exact-values-from-the-robot) gives the command for each one.
+Because HERO is an unmodified standard HSR, Toyota's figures apply to it directly. Exact values that depend on the individual robot (CPU model, joint limits, camera calibration and so on) are read from the robot itself; the section [Reading exact values from the robot](#reading-exact-values-from-the-robot) gives the command for each one.
 
 ## System at a glance
 
